@@ -1,6 +1,6 @@
 ## PureEntitiesX API
 
-RevivalPMMP is always looking to make sure their plugins are compatible with others. PureEntitiesX's API is currently limited, but is being expanded as fast as we can. 
+RevivalPMMP seeks to create plugins that are compatible with others and easy to interface with. PureEntitiesX's API is currently limited and underdevelopment as the PocketMine-MP server software is moving to its next stable version. 
 
 The only current Event in the API is the `CreatureSpawnEvent`
 
