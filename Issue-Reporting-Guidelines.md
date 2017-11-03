@@ -1,6 +1,8 @@
 # Issue Reporting Guidelines
 
-These guidelines __MUST__ be followed when submitting an issue on GitHub.  We will try to simplify this process as much as possible but we cannot fix problems without a minimum amount of __ACCURATE INFORMATION__.
+These guidelines __MUST__ be followed when submitting an issue on GitHub.  We will try to simplify this process as much as possible but we cannot fix problems without a minimum amount of __ACCURATE INFORMATION__.  A properly completed example can be found here:  
+
+https://github.com/RevivalPMMP/PureEntitiesX/issues/248
 
 __Before submitting any issue:__  
 Search the current issues to see if any existing problem is similar or the same as the problem you are having.  If you find something that is the same or similar to the problem you are having, comment in that issue where possible.  Otherwise, gather as much of the follwing as possible and submit a new issue.
