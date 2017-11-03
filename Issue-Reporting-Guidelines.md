@@ -1,0 +1,37 @@
+# Issue Reporting Guidelines
+
+These guidelines __MUST__ be followed when submitting an issue on GitHub.  We will try to simplify this process as much as possible but we cannot fix problems without a minimum amount of __ACCURATE INFORMATION__.
+
+__Before submitting any issue:__
+Search the current issues to see if any existing problem is similar or the same as the problem you are having.  If you find something that is the same or similar to the problem you are having, comment in that issue where possible.  Otherwise, gather as much of the follwing as possible and submit a new issue.
+
+## ABSOLUTELY REQUIRED
+Failure to provide any information from this list will result in the issue being closed.
+
+* PureEntitesX Version.
+* Where you downloaded PureEntitesX from. (Copies of PureEntitesX that do not come from official sources will be ignored.)
+* PocketMine-MP Version.  (We do not support any other server software.)
+* Supporting error logs or a __DETAILED DESCRIPTION__ of the problem.
+
+## HIGHLY RECOMMENDED
+If these items are not provided, you issue may be marked with a low priority and take longer to resolve.
+
+PHP Version Number
+Other Plugins Installed
+Steps To Reproduce The Issue
+
+### Other Helpful Information.
+These items can be helpful in some situations but won't directly impact getting your issue resolved unless specifically requested:
+
+* Operating system the server is run on.
+* Average number of clients connected to the server.
+* A copy of your config.yml file from the plugins/PureEntitesX folder.
+
+
+
+If you have questions, check our FAQ:  
+https://github.com/RevivalPMMP/PureEntitiesX/wiki/Frequently-Asked-Questions-(FAQ)
+
+or get in touch with us on Gitter:  
+[![Join the chat at https://gitter.im/RevivalPMMP/PureEntitiesX](https://badges.gitter.im/RevivalPMMP/PureEntitiesX.svg)](https://gitter.im/RevivalPMMP/PureEntitiesX?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+
