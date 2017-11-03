@@ -2,11 +2,14 @@
 
 These guidelines __MUST__ be followed when submitting an issue on GitHub.  We will try to simplify this process as much as possible but we cannot fix problems without a minimum amount of __ACCURATE INFORMATION__.
 
-__Before submitting any issue:__
+__Before submitting any issue:__  
 Search the current issues to see if any existing problem is similar or the same as the problem you are having.  If you find something that is the same or similar to the problem you are having, comment in that issue where possible.  Otherwise, gather as much of the follwing as possible and submit a new issue.
 
+__When Submitting an Issue__  
+Code blocks are necessary when pasting information from the console or logs directly into the issue.  If you aren't sure how to use code blocks, include a copy of the log that shows the error instead of pasting it into the report. 
+
 ## ABSOLUTELY REQUIRED
-Failure to provide any information from this list will result in the issue being closed.
+Failure to provide any information from this list will result in the issue being closed as 'Invalid'.
 
 * PureEntitesX Version.
 * Where you downloaded PureEntitesX from. (Copies of PureEntitesX that do not come from official sources will be ignored.)
@@ -16,9 +19,9 @@ Failure to provide any information from this list will result in the issue being
 ## HIGHLY RECOMMENDED
 If these items are not provided, you issue may be marked with a low priority and take longer to resolve.
 
-PHP Version Number
-Other Plugins Installed
-Steps To Reproduce The Issue
+* PHP Version Number
+* Other Plugins Installed
+* Steps To Reproduce The Issue
 
 ### Other Helpful Information.
 These items can be helpful in some situations but won't directly impact getting your issue resolved unless specifically requested:
