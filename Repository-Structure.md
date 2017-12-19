@@ -15,6 +15,6 @@ New versions will start as a Project, Issue, or other documented list of desired
 At no time should significant code changes happen directly on the `master` branch.  Direct changes on the `master` branch should be for small changes such as API version bumps, grammar corrections, or the addition and/or removal of comments.  All other significant changes will be developed in their own branch.
 
 Once the final function or feature branch for a version is complete, all changes to master will stop long enough for the version to be finalized and released.  This process should not take more than 7 days to complete under most circumstances.  Steps to finalizing a version:
-Determine Version Number
-Versioning Will Follow Guidelines that are TBD
-Create Version Branch with Appropriate Labels and Tags
+* Determine Version Number
+  * Versioning Will Follow Guidelines that are TBD
+* Create Version Branch with Appropriate Labels and Tags
