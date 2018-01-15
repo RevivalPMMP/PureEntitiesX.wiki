@@ -1,12 +1,13 @@
 ## Known Bugs in PureEntitiesX
 
+* CPU loads at 100% after continued use
+* Mobs have unusual/buggy movement
 * Animals can't swim
 * Spawners don't work
 * Riding mobs does not work
 * Villagers do not trade
 * Water Animals do not spawn
-* Mobs have unusual/buggy movement
-* CPU loads at 100% after continued use
 * Enderman don't always respond to being looked at 
 
-Please note that most of these bugs are features that are planed to be implemented soon. Stay tuned for more features!
+This list is not intended to be comprehensive.  Please check the repository issues for a more accurate list and updates.
+https://github.com/RevivalPMMP/PureEntitiesX/issues
