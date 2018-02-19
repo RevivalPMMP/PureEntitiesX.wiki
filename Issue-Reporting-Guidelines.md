@@ -5,7 +5,7 @@ These guidelines __MUST__ be followed when submitting an issue on GitHub.  We wi
 https://github.com/RevivalPMMP/PureEntitiesX/issues/248
 
 __Before submitting any issue:__  
-Search the current issues to see if any existing problem is similar or the same as the problem you are having.  If you find something that is the same or similar to the problem you are having, comment in that issue where possible.  Otherwise, gather as much of the follwing as possible and submit a new issue.
+PureEntitiesX is being developed to target specific versions of PocketMine-MP.  Each release will include information for what version of PocketMine-MP was targeted. If you are not using the targeted version of PocketMine-MP, you will need to try using that version first. Once you've tested with the target version, search the current issues to see if any existing problem is similar or the same as the problem you are having.  If you find something that is the same or similar to the problem you are having, comment in that issue where possible.  Otherwise, gather as much of the following as possible and submit a new issue.
 
 __When Submitting an Issue__  
 Code blocks are necessary when pasting information from the console or logs directly into the issue.  If you aren't sure how to use code blocks, include a copy of the log that shows the error instead of pasting it into the report. 
