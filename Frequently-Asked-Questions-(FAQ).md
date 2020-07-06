@@ -7,7 +7,7 @@
 ### What are the offical sources for PureEntitiesX?
   * https://github.com/RevivalPMMP/PureEntitiesX
   * https://poggit.pmmp.io/ci/RevivalPMMP/PureEntitiesX/PureEntitiesX
-  * https://poggit.pmmp.io/p/PureEntitiesX (Currently outdated)
+  * https://poggit.pmmp.io/p/PureEntitiesX
 ### When will `<INSERT FEATURE NAME HERE>` be available?
   * Short and simple, when we (or possibly you) finish adding it.  This software is provided at no cost which means the developers have to rely on other sources of income (such as jobs).  Updates and functionality will be added as time permits.
 ### But I want it now! What will it take to get it now?!
